@@ -1,0 +1,11 @@
+-Ie:\iSeeTraining\cpp\wp1\project1
+-Ie:\Programs\mingw64\include\c++\11.2.0
+-Ie:\Programs\mingw64\include\c++\11.2.0\x86_64-w64-mingw32
+-Ie:\Programs\mingw64\include\c++\11.2.0\backward
+-Ie:\Programs\mingw64\lib\gcc\x86_64-w64-mingw32\11.2.0\include
+-Ie:\Programs\mingw64\include
+-Ie:\Programs\mingw64\lib\gcc\x86_64-w64-mingw32\11.2.0\include-fixed
+-Ie:\Programs\mingw64\x86_64-w64-mingw32\include
+-std=c++17
+-target
+x86_64-w64-mingw32

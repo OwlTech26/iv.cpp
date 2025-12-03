@@ -1,0 +1,7 @@
+# ============================
+# CodeLite CPP Projects
+# ============================
+Debug/
+Release/
+*.exe
+*.bak
